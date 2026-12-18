@@ -1,0 +1,15 @@
+**
+!package.json
+!package-lock.json
+!Makefile
+!nest-cli.json
+!tsconfig.json
+!tsconfig.build.json
+!prisma.config.ts
+!prisma/schema.prisma
+!prisma/migrations/migration_lock.toml
+!prisma/migrations/*/migration.sql
+!src/**/*.ts
+src/generated
+!eslint.config.mjs
+!.prettierrc
